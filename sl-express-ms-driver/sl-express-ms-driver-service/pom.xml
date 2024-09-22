@@ -13,6 +13,7 @@
     <artifactId>sl-express-ms-driver-service</artifactId>
     <version>1.1-SNAPSHOT</version>
     <description>司机微服务</description>
+    
 
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
