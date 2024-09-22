@@ -9,6 +9,7 @@
         <artifactId>sl-express-parent</artifactId>
         <version>1.4</version>
     </parent>
+    
 
     <groupId>com.sl-express.ms.base</groupId>
     <artifactId>sl-express-ms-base-api</artifactId>
