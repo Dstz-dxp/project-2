@@ -13,6 +13,7 @@
     <artifactId>sl-express-ms-courier-service</artifactId>
     <version>1.1-SNAPSHOT</version>
     <description>快递员微服务</description>
+    
 
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
