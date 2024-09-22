@@ -8,6 +8,7 @@
         <artifactId>sl-express-parent</artifactId>
         <version>1.4</version>
     </parent>
+    
 
     <groupId>com.sl-express.gateway</groupId>
     <artifactId>sl-express-gateway</artifactId>
