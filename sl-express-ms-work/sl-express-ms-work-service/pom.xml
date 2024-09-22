@@ -14,6 +14,7 @@
     <artifactId>sl-express-ms-work-service</artifactId>
     <version>1.1-SNAPSHOT</version>
     <description>运单、取派件任务微服务</description>
+    
 
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
